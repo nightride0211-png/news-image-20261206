@@ -12,8 +12,8 @@ the make.fun bounty
 ## The image
 
 `entry.png` is a 1024×1024 newspaper front page, **The Daily Globe**, dated
-**SUNDAY 6 DECEMBER 2026**. It carries **33 stories, 10 drawn scenes, 14 regions,
-18 fields, a UTC timeline and a map**, every story dated and sourced:
+**SUNDAY 6 DECEMBER 2026**. It carries **33 stories, 13 drawn scenes, 14 regions,
+18 fields, an hour-by-hour UTC timeline and a map**, every story dated and sourced:
 
 - **Lead:** Israel says it killed Nafez Sbeih, head of Hamas's military wing, in
   an overnight strike on a Gaza City apartment block — the fifth commander to
@@ -37,7 +37,11 @@ the make.fun bounty
   Kremlin on Europe's role in talks, and Australia's heatwave.
 
 Trust signals on the image: a date check, a one-day-only guarantee, a six-figure
-numbers bar, a UTC timeline of the day, and a world map with numbered story dots.
+numbers bar, an hour-by-hour UTC timeline (00:00–22:00) of the day, and a world
+map with numbered story dots. The eight grid stories each carry a full drawn
+vignette, and three more drawn scenes illustrate the briefs (Gaza floods,
+Shanghai/Australia heat, northern lights from the ISS) — 13 drawn scenes in all
+(including the lead scene and the map).
 
 Every story happened, or was first reported, on Sunday 6 December 2026. Stories
 from other days — including Saturday's Reko Diq attack itself, the Fort Hood

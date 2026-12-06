@@ -5,10 +5,10 @@
 //
 // The program copies the front page held in this repository (entry.png, drawn
 // from frontpage.html with render.mjs — 33 stories verified against reporting
-// of Sunday 6 December 2026, 10 drawn scenes, a UTC timeline and a map) to
-// /output/entry.png. The rules allow a program to copy an image the repository
-// holds, and the image is the whole entry: the judge sees exactly the bytes
-// copied.
+// of Sunday 6 December 2026, 13 drawn scenes, an hour-by-hour UTC timeline
+// and a map) to /output/entry.png. The rules allow a program to copy an image
+// the repository holds, and the image is the whole entry: the judge sees
+// exactly the bytes copied.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
